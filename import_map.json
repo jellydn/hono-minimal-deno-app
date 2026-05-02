@@ -2,8 +2,8 @@
   "imports": {
     "/": "./",
     "./": "./",
-    "http/": "https://deno.land/std@0.168.0/http/",
-    "hono/": "https://deno.land/x/hono@v2.6.2/",
-    "testing/": "https://deno.land/std@0.167.0/testing/"
+    "http/": "https://deno.land/std@0.224.0/http/",
+    "hono/": "https://deno.land/x/hono@v2.7.8/",
+    "testing/": "https://deno.land/std@0.224.0/testing/"
   }
 }
