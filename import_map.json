@@ -3,7 +3,7 @@
     "/": "./",
     "./": "./",
     "http/": "https://deno.land/std@0.224.0/http/",
-    "hono/": "https://deno.land/x/hono@v2.7.8/",
+    "hono/": "https://deno.land/x/hono@v4.3.11/",
     "testing/": "https://deno.land/std@0.224.0/testing/"
   }
 }
